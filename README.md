@@ -1,6 +1,6 @@
 # Hi, I'm Aydın
 
-I build small, calm apps and the tools around them. Mostly Flutter and Dart, with Go and Swift where they fit.
+I build small, calm apps and the tools around them. I work in Flutter, Dart and PHP, and pick up Go, Swift and others where they fit.
 
 ## Pomelo
 
